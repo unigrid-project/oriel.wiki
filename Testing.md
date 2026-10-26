@@ -6,9 +6,9 @@ An Oriel application can be tested without opening a window or a browser. `oriel
 
 ```xml
 <dependency>
-	<groupId>org.unigrid.oriel</groupId>
+	<groupId>com.github.unigrid-project.oriel</groupId>
 	<artifactId>oriel-server</artifactId>
-	<version>0.1.0-SNAPSHOT</version>
+	<version>v0.0.1</version>
 	<type>test-jar</type>
 	<scope>test</scope>
 </dependency>
@@ -19,7 +19,7 @@ An Oriel application can be tested without opening a window or a browser. `oriel
 </dependency>
 ```
 
-`ServedTest` starts and stops the server around each test with jqwik's lifecycle, so the tests are jqwik `@Example`s. The test-jar brings no logging setup, so the application's own `logback-test.xml` applies.
+It comes from JitPack like the rest of Oriel; see [Getting started](Getting-started). `ServedTest` starts and stops the server around each test with jqwik's lifecycle, so the tests are jqwik `@Example`s. The test-jar brings no logging setup, so the application's own `logback-test.xml` applies.
 
 ## What the helpers are
 

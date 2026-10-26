@@ -4,13 +4,20 @@ This page builds the smallest Oriel application: one page with a form, one actio
 
 ## 1. Add Oriel to the build
 
-`oriel-window` brings `oriel-server` with it. Oriel logs through SLF4J, so add a binding such as Logback to see what it says.
+Oriel is released from tags and fetched through [JitPack](https://jitpack.io/#unigrid-project/oriel), which builds the tag it is asked for, so no token is needed. `oriel-window` brings `oriel-server` with it. Oriel logs through SLF4J, so add a binding such as Logback to see what it says.
 
 ```xml
+<repositories>
+	<repository>
+		<id>jitpack</id>
+		<url>https://jitpack.io</url>
+	</repository>
+</repositories>
+
 <dependency>
-	<groupId>org.unigrid.oriel</groupId>
+	<groupId>com.github.unigrid-project.oriel</groupId>
 	<artifactId>oriel-window</artifactId>
-	<version>0.1.0-SNAPSHOT</version>
+	<version>v0.0.1</version>
 </dependency>
 <dependency>
 	<groupId>ch.qos.logback</groupId>
@@ -20,7 +27,7 @@ This page builds the smallest Oriel application: one page with a form, one actio
 </dependency>
 ```
 
-Releases are published to GitHub Packages, where the repository `https://maven.pkg.github.com/unigrid-project/oriel` needs a GitHub token in `settings.xml`. Until a release exists, build Oriel and put it in your local repository with `./mvnw install`.
+The version is the tag's name, `v0.0.1`. To work against Oriel's latest code instead, build it with `./mvnw install`: that puts it in your local Maven repository as `org.unigrid.oriel`, at the version in Oriel's pom, such as `0.0.2-SNAPSHOT`.
 
 ## 2. A view and its template
 

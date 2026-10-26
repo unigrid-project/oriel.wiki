@@ -9,7 +9,7 @@ Oriel needs Java 25. Build and test it with the Maven wrapper:
 ./mvnw install     # also put the jars in the local Maven repository, for an application to use
 ```
 
-It builds three artifacts, all with the group `org.unigrid.oriel`:
+It builds three artifacts. A local install names them with the group `org.unigrid.oriel`, and JitPack with `com.github.unigrid-project.oriel`:
 
 | Artifact | What it is |
 |---|---|
@@ -17,7 +17,7 @@ It builds three artifacts, all with the group `org.unigrid.oriel`:
 | `oriel-server` with `<type>test-jar</type>` | The test helpers; see [Testing an application](Testing) |
 | `oriel-window` | The window; it brings `oriel-server` with it |
 
-A release is made by pushing a tag such as `v0.1.0` from `master`. That leaves a draft release with the jars, and publishing the draft puts the version into GitHub Packages, where applications fetch it from.
+A release is made by pushing a tag such as `v0.0.1` from `master`. That leaves a draft release with the jars, which is published from the Releases page. Applications fetch a released version through [JitPack](https://jitpack.io/#unigrid-project/oriel), which builds it from the tag with the Java set in `jitpack.yml`; see [Getting started](Getting-started).
 
 ## Running an application in development
 
