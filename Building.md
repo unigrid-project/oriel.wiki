@@ -17,7 +17,7 @@ It builds three artifacts. A local install names them with the group `org.unigri
 | `oriel-server` with `<type>test-jar</type>` | The test helpers; see [Testing an application](Testing) |
 | `oriel-window` | The window; it brings `oriel-server` with it |
 
-A release is made by pushing a tag such as `v0.0.1` from `master`. That leaves a draft release with the jars, which is published from the Releases page. Applications fetch a released version through [JitPack](https://jitpack.io/#unigrid-project/oriel), which builds it from the tag with the Java set in `jitpack.yml`; see [Getting started](Getting-started).
+A release is made by pushing a tag such as `v0.0.2` from `master`. That leaves a draft release with the jars, which is published from the Releases page. Publishing it also tags the same commit `0.0.2`, without the `v`, because JitPack takes the tag as the Maven version and Maven wants one that starts with a digit; applications name that one. Applications fetch a released version through [JitPack](https://jitpack.io/#unigrid-project/oriel), which builds it from the tag with the Java set in `jitpack.yml`; see [Getting started](Getting-started).
 
 ## Running an application in development
 

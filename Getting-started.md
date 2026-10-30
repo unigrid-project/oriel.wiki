@@ -17,7 +17,7 @@ Oriel is released from tags and fetched through [JitPack](https://jitpack.io/#un
 <dependency>
 	<groupId>com.github.unigrid-project.oriel</groupId>
 	<artifactId>oriel-window</artifactId>
-	<version>v0.0.1</version>
+	<version>0.0.1</version>
 </dependency>
 <dependency>
 	<groupId>ch.qos.logback</groupId>
@@ -27,7 +27,7 @@ Oriel is released from tags and fetched through [JitPack](https://jitpack.io/#un
 </dependency>
 ```
 
-The version is the tag's name, `v0.0.1`. To work against Oriel's latest code instead, build it with `./mvnw install`: that puts it in your local Maven repository as `org.unigrid.oriel`, at the version in Oriel's pom, such as `0.0.2-SNAPSHOT`.
+The version is the tag's name, `0.0.1`; 0.0.1 is also tagged `v0.0.1`, which still works but is not a version Maven can order. To work against Oriel's latest code instead, build it with `./mvnw install`: that puts it in your local Maven repository as `org.unigrid.oriel`, at the version in Oriel's pom, such as `0.0.2-SNAPSHOT`.
 
 ## 2. A view and its template
 

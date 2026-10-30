@@ -8,7 +8,7 @@ An Oriel application can be tested without opening a window or a browser. `oriel
 <dependency>
 	<groupId>com.github.unigrid-project.oriel</groupId>
 	<artifactId>oriel-server</artifactId>
-	<version>v0.0.1</version>
+	<version>0.0.1</version>
 	<type>test-jar</type>
 	<scope>test</scope>
 </dependency>
