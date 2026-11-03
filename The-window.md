@@ -16,11 +16,12 @@ final Application application = new Application(
 
 Nothing has a default. The opening size cannot be smaller than the minimum.
 
-**The id** is lowercase letters, digits and `-`, starting with a letter. It ends up in a folder name, a property and a cookie:
+**The id** is lowercase letters, digits and `-`, starting with a letter. It ends up in folder names, a property and a cookie:
 
 | Name | Built from the id | For `hello` |
 |---|---|---|
 | Downloaded engine | `~/.<id>/jcef` | `~/.hello/jcef` |
+| Browser data, also for an installed application | `~/.<id>/browser/cef` | `~/.hello/browser/cef` |
 | Property naming a bundled engine | `<id>.jcef` | `-Dhello.jcef=…` |
 | Session cookie | `<id>-session` | `hello-session` |
 
